@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Kesava
 
-<!--
-**kesava0105/kesava0105** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Data Scientist and AI/ML Engineer building practical projects in machine learning, data, and backend APIs.
 
-Here are some ideas to get you started:
+## What I'm working on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[Predictive Maintenance](https://github.com/kesava0105/projects/tree/main/predictive-maintenance)** — imbalanced machine-failure classification with validation-based model selection, holdout evaluation, and a FastAPI service.
+- **[Personal Memory Graph](https://github.com/kesava0105/projects/tree/main/persona-memory-mvp)** — a local-first prototype combining TF-IDF retrieval, entity relationships, SQLite, and FastAPI.
+
+## Tools
+
+Python · pandas · scikit-learn · FastAPI · SQLite · NetworkX · GitHub Actions
+
+## Projects
+
+See the code, setup guides, evaluation results, and project limitations in my [projects repository](https://github.com/kesava0105/projects).
